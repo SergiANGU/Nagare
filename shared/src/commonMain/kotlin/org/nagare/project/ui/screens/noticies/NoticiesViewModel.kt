@@ -48,7 +48,7 @@ class NoticiesViewModel(
                     titol = titol.trim(),
                     cos = cos.trim(),
                     tipus = tipus,
-                    data = kotlinx.datetime.Clock.System.now().toEpochMilliseconds(),
+                    data = kotlin.time.Clock.System.now().toEpochMilliseconds(),
                     autorUid = uid
                 )
                 noticiesRepo.createNoticia(noticia)
